@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: esafety-carrier-service
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: SHOPIFY_CARRIER_SECRET
+        sync: false
